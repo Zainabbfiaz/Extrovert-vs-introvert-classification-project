@@ -146,26 +146,6 @@ Next steps someone could try:
 
 ---
 
-## ▶️ How to reproduce
-
-1. **Get the data.** Create a free Kaggle account, accept the rules on the [competition page](https://www.kaggle.com/competitions/playground-series-s5e7), then download the three CSV files from the [Data tab](https://www.kaggle.com/competitions/playground-series-s5e7/data) into a folder called `data/` at the top of this repository:
-   ```
-   data/train.csv
-   data/test.csv
-   data/sample_submission.csv
-   ```
-   Or, with the [Kaggle CLI](https://github.com/Kaggle/kaggle-api) set up:
-   ```bash
-   kaggle competitions download -c playground-series-s5e7 -p data
-   ```
-   ```bash
-   unzip data/playground-series-s5e7.zip -d data
-   ```
-2. **Install the packages** (Python 3.10+; tested with Python 3.13, pandas 3.0, scikit-learn 1.9):
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. **Run the notebooks in order**, each from top to bottom: `01` → `02` → `03` → `04`. Notebooks 02 and 03 save the figures into `figures/`, and notebook 04 writes `submission.csv`. A fixed seed (`random_state=42`) gives the same numbers on every run.
 
 ## 📁 Overview of files
 
