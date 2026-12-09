@@ -49,7 +49,7 @@ Every decision, with its reason (details in [`01_first_look.ipynb`](01_first_loo
 
 Per-class histograms are **normalized** (`density=True`, so each class sums to 1 despite the 3:1 imbalance) and use **the same bins** (one per whole-number value).
 
-![All numerical features by class]
+![All numerical features by class](figures/numeric_features_by_class.png)
 
 Every numerical feature separates the classes in the expected direction: introverts spend more time alone and score lower on every social feature.
 
